@@ -1,0 +1,310 @@
+
+.hyd-login {
+  min-height: 100vh;
+  width: 100%;
+  padding: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'DM Sans', sans-serif;
+  background:
+    linear-gradient(rgba(17,48,27,0.35), rgba(17,48,27,0.35)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=90")
+    center / cover no-repeat;
+}
+
+.hyd-login-card {
+  width: 100%;
+  max-width: 1120px;
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 80px rgba(29,67,39,0.15);
+}
+
+/* BRAND SECTION */
+
+.hyd-login-brand {
+  padding: 48px 50px 30px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  background:
+    linear-gradient(rgba(19,57,34,0.80), rgba(19,57,34,0.91)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85")
+    center / cover;
+}
+
+.hyd-login-logo {
+  font-size: 29px;
+  font-weight: 700;
+}
+
+.hyd-login-logo span {
+  color: #c6e3a0;
+  font-size: 35px;
+}
+
+.hyd-login-tagline {
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin: 6px 0 0 44px;
+  color: #d1e4ce;
+}
+
+.hyd-login-content {
+  margin-top: 115px;
+}
+
+.hyd-login-eyebrow {
+  color: #c6e3a0;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.hyd-login-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 47px;
+  line-height: 1.22;
+  margin: 20px 0;
+}
+
+.hyd-login-content h1 span {
+  color: #c6e3a0;
+  font-style: italic;
+}
+
+.hyd-login-content p {
+  color: #e1e9df;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 350px;
+}
+
+.hyd-login-benefits {
+  margin-top: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hyd-login-benefits div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 14px;
+}
+
+.hyd-login-benefits span {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #d6e9bf;
+  color: #285c3b;
+}
+
+.hyd-login-footer {
+  margin-top: auto;
+  padding-top: 40px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #c6d9c2;
+}
+
+/* LOGIN FORM */
+
+.hyd-login-form-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 55px;
+  background: white;
+}
+
+.hyd-login-form-wrapper {
+  width: 100%;
+  max-width: 410px;
+}
+
+.hyd-login-heading > span {
+  font-size: 11px;
+  color: #628b61;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hyd-login-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  color: #203b29;
+  margin: 12px 0;
+}
+
+.hyd-login-heading p {
+  font-size: 14px;
+  color: #7b857c;
+  margin-bottom: 35px;
+}
+
+.hyd-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hyd-login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hyd-login-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #455548;
+}
+
+.hyd-login-field input {
+  height: 50px;
+  padding: 0 15px;
+  border: 1px solid #dce3da;
+  border-radius: 9px;
+  background: #fcfdfb;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.hyd-login-field input:focus {
+  border-color: #56845b;
+  box-shadow: 0 0 0 3px rgba(86,132,91,0.10);
+}
+
+.hyd-forgot {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.hyd-forgot a,
+.hyd-create-account a {
+  text-decoration: none;
+  color: #285c3b;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.hyd-login-error {
+  color: #c0392b;
+  font-size: 13px;
+}
+
+.hyd-login-submit {
+  height: 52px;
+  border: none;
+  border-radius: 9px;
+  background: #285c3b;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.25s;
+}
+
+.hyd-login-submit:hover {
+  background: #1c462c;
+  transform: translateY(-1px);
+}
+
+.hyd-login-submit span {
+  font-size: 20px;
+}
+
+.hyd-create-account {
+  text-align: center;
+  font-size: 13px;
+  color: #7d857c;
+  margin-top: 10px;
+}
+
+.hyd-login-bottom {
+  text-align: center;
+  margin-top: 65px;
+  font-size: 11px;
+  color: #98a293;
+}
+
+.hyd-login-bottom span {
+  color: #6c9867;
+}
+
+.hyd-login-mobile-logo {
+  display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+  .hyd-login {
+    padding: 20px;
+  }
+
+  .hyd-login-brand {
+    padding: 35px 28px;
+  }
+
+  .hyd-login-content h1 {
+    font-size: 36px;
+  }
+
+  .hyd-login-form-panel {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hyd-login {
+    padding: 0;
+    background-attachment: scroll;
+  }
+
+  .hyd-login-card {
+    display: block;
+    min-height: 100vh;
+    border-radius: 0;
+  }
+
+  .hyd-login-brand {
+    display: none;
+  }
+
+  .hyd-login-form-panel {
+    min-height: 100vh;
+    padding: 35px 24px;
+    align-items: flex-start;
+  }
+
+  .hyd-login-mobile-logo {
+    display: block;
+    color: #285c3b;
+    font-weight: 700;
+    font-size: 25px;
+    margin-bottom: 40px;
+  }
+
+  .hyd-login-heading h2 {
+    font-size: 31px;
+  }
+
+  .hyd-login-bottom {
+    margin-top: 45px;
+  }
+}
